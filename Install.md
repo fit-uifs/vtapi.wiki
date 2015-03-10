@@ -23,7 +23,7 @@ For the development v2.0 use please
 Finally, edit the vtapi.conf file to meet your configuration requirements.
 
 ## PostgreSQL
-You can find the required database scripts in the `postgres/` folder to create database or schema (you may want replace "test" with something else).
+You can find the required database scripts in the [postgres](https://github.com/fit-uifs/vtapi/tree/master/postgres) folder to create database or schema (you may want replace "test" with something else).
 
 ### Postgis 2.0
 * PostgreSQL 9.1+
