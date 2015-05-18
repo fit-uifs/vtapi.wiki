@@ -20,17 +20,7 @@ This version is considered to be stable. To create the documentation, please see
 The Czech version of the user manual and pages can be found at the [VTApi page](http://vidte.fit.vutbr.cz/vtapi.html) of the vidte server.
 
 ## Obsolete and unsupported versions
-###Version 2.0
-**This version is considered as obsolete and unsupported (not recommended) version.**
+###Version 2.0 and older (1.5, 1)
+**These versions are considered as obsolete and unsupported (not recommended) versions.**
 
-To create the documentation, please see the [[Install]] page. For the complete API and database schema of version 2.0 see the [cheatsheet](http://vidte.fit.vutbr.cz/doc/Schemas.pdf).
-
-###Version 1.5
-**This version is considered as obsolete and unsupported (not recommended) version.**
-
-To create the documentation, please see the [[Install]] page. For the complete API and database schema of version 1.5 see the [cheatsheet](http://vidte.fit.vutbr.cz/doc/Schemas.pdf).
-
-### Version 1
-**This version is considered as obsolete and unsupported (not recommended) version.**
-
-To create the documentation, please see the [[Install]] page. For the complete API and database schema of version 1 see the [cheatsheet](http://vidte.fit.vutbr.cz/doc/schemas.pdf).
+To create the documentation, please see the [[Install]] page. For the complete API and database schema see the [cheatsheet](http://vidte.fit.vutbr.cz/doc/Schemas.pdf).
