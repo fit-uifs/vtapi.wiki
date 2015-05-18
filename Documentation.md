@@ -11,8 +11,8 @@ You can find SQL scripts for the PostgreSQL database in the [postgres/](https://
 
 The class diagrams are commented best in the reference documentation below.
 
-## Version 2.0
-[The reference documentation](http://vidte.fit.vutbr.cz/doc/html/) of version 2.0 (2015).
+## Version 2.5
+[The reference documentation](http://vidte.fit.vutbr.cz/doc/html/) of version 2.5 (2015).
 
 This version is considered to be stable. To create the documentation, please see the [[Install]] page.
 
@@ -20,6 +20,11 @@ This version is considered to be stable. To create the documentation, please see
 The Czech version of the user manual and pages can be found at the [VTApi page](http://vidte.fit.vutbr.cz/vtapi.html) of the vidte server.
 
 ## Obsolete and unsupported versions
+###Version 2.0
+**This version is considered as obsolete and unsupported (not recommended) version.**
+
+To create the documentation, please see the [[Install]] page. For the complete API and database schema of version 2.0 see the [cheatsheet](http://vidte.fit.vutbr.cz/doc/Schemas.pdf).
+
 ###Version 1.5
 **This version is considered as obsolete and unsupported (not recommended) version.**
 
