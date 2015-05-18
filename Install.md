@@ -10,10 +10,10 @@
 * _(Windows was supported in pre2, but there is no priority to ensure compatibility at this time - you can consult usage in Windows with Tomas Volf)_
 
 ## Getting VTApi sources
-For the development v2.0 use please
+For the development of the current trunk use please
     git clone `git@github.com:fit-uifs/vtapi.git` .
 
-## Build version 2.0 (also 1.6)
+## Build version 2.5 (also 2.0 and 1.6)
     ./autogen.sh
     ./configure --enable-doc --without-postgis
     make
